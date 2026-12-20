@@ -1,23 +1,13 @@
 # Playspace Mover
 
-Move your SteamVR playspace in VRChat — slide, teleport, fly, spin, and draw shapes or images
+Moves your SteamVR playspace in VRChat — slide, teleport, fly, spin, or draw shapes and images
 by shifting the room around you instead of moving your body. Controlled in-headset from a panel
-you capture onto your hand with OVR Toolkit.
+you hold with OVR Toolkit.
 
-**Download:** grab the latest `.exe` from [Releases](../../releases) — no install, just run it.
+**[Download the latest release](https://github.com/iz8nzax05/playspace-mover/releases/latest)**
 
-**You'll also need:**
-- SteamVR running
-- OVR Toolkit, to capture the panel onto your hand in-headset
-- OpenVR2Key, to bind a controller button to the app's hotkey
+Needs SteamVR running, OVR Toolkit to hold the panel, and OpenVR2Key to bind a hotkey.
 
-**What it does:**
-- Teleport patterns, joystick drift, fly, arm-drag
-- Sidestep — a fast side-to-side glitch effect
-- Draw / Shapes / Image — trace a shape or a photo into a path, then hold a pen in VRChat while
-  the playspace walks that path under you
-
-Full source and a proper repo are coming soon (no date yet) — this is just the binary for now,
-for anyone who wants to try it early.
+Full source and a proper repo are coming soon (no date yet) — this is just the binary for now.
 
 Questions or bugs? DM me on Discord: izinzaxx
